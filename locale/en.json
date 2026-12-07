@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Draw.io autopilot",
+    "description": "Lets the agent work the installed draw.io desktop itself: build a diagram from a list of shapes and connections, change an existing page, read a .drawio file with compressed pages, render PNG, SVG, PDF or JPG, and open the editor for you. Shapes, the standard palette and the layout are chosen automatically, and every result is checked by rendering it. Includes a skill that explains which tool to use for a flowchart, architecture, sequence, ER, network, or mind map.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Diagram flow">
+  <g fill="none" stroke="#8a9bb0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18.5 11.4v6.2H10.5v7.1" />
+    <path d="M18.5 17.6h8v7.1" />
+  </g>
+  <g fill="#8a9bb0">
+    <path d="M10.5 25.4 7.6 21.9h5.8z" />
+    <path d="M26.5 25.4 23.6 21.9h5.8z" />
+  </g>
+  <g fill="#3d7ab8">
+    <rect x="14" y="4" width="9" height="7.4" rx="2.2" />
+    <rect x="5" y="24.6" width="11" height="8" rx="2.2" />
+  </g>
+  <rect x="20.5" y="24.6" width="11" height="8" rx="2.2" fill="#5b95c9" />
+</svg>

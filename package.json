@@ -1,0 +1,42 @@
+{
+  "name": "dsh-drawio-autopilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "draw.io desktop autopilot for DeepSeek Harness: create, edit, inspect, render, and open .drawio diagrams",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "drawio",
+    "diagrams",
+    "diagram"
+  ],
+  "author": "XDsiroriginal",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XDsiroriginal/dsh-drawio-autopilot.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "skills",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
